@@ -1,0 +1,32 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+sqlalchemy==2.0.23
+alembic==1.12.1
+
+# Auth + validation
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+pydantic[email]==2.5.0
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# Background + cache (optional but safe to install)
+redis==5.0.1
+celery==5.3.4
+
+# Core numerics
+numpy>=1.24.3,<2
+
+# Tests
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+
+# Optional ML/Video deps (commented to keep quick local setup smooth).
+# Uncomment as needed for server-side video processing or GPU ML.
+# opencv-python==4.8.1.78
+# mediapipe>=0.10.13,<0.11
+# torch==2.1.1
+# torchvision==0.16.1
+# onnxruntime==1.16.3
